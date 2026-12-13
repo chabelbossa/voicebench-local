@@ -1,0 +1,7 @@
+backend: ct2
+device: cpu
+threads: 4
+language: sw
+model: ../work/models/ct2
+manifest: ../work/clips.json
+repeats: 2

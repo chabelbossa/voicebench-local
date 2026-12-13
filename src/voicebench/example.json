@@ -1,0 +1,1225 @@
+{
+  "schema": "voicebench-local/example-1",
+  "runs": [
+    {
+      "direction": "forward",
+      "configuration": "cpu1",
+      "load_s": 2.5233664580155164,
+      "first_s": 1.6240511670475826,
+      "peak_rss_bytes": 1690910720,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 1.424401958938688,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.5487349999602884,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.4163402919657528,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.4017607920104638,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.439717417000793,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.2697169580496848,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.6221081669209525,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.5738441669382155,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.5242009579669684,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.5934382500126958,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.3834088339935988,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.745657000108622,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.572440208052285,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.349996457924135,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.4198068339610472,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.407675875001587,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.6327690420439467,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.3582055000588298,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.4784281249158084,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.552552416920662,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "forward",
+      "configuration": "cpu4",
+      "load_s": 2.375835584010929,
+      "first_s": 1.409176249988377,
+      "peak_rss_bytes": 1689010176,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 1.1634859580080956,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.5081185000017285,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.2273879579734057,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.1951024589361623,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.3627160830656067,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.6522369170561433,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.583637582953088,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.2068760000402108,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.1051231669262052,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.0991803749930114,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.9684086659690365,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.1442046669544652,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.032968416926451,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.9732082089176401,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.0808178749866784,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.965771000017412,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.2545652500120923,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.030836374964565,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2686617909930646,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.181320667034015,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "forward",
+      "configuration": "metal",
+      "load_s": 3.65935441700276,
+      "first_s": 2.4635836250381544,
+      "peak_rss_bytes": 542408704,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 2.1446219999343157,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.6904712920077145,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.308879749965854,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.84076091600582,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 2.5261592499446124,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 2.0017540419939905,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 3.8050427079433575,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.477032957947813,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 2.1517715000081807,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 2.663358625024557,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2647658330388367,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.000065042055212,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.504246416967362,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2963774160016328,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.5538519589463249,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.4828882910078391,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 2.2464599589584395,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.5073306249687448,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 2.5529752919683233,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.9437395830173045,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "forward",
+      "configuration": "ct2",
+      "load_s": 2.552026959019713,
+      "first_s": 1.8818055840674788,
+      "peak_rss_bytes": 1519091712,
+      "same_as_first": 20,
+      "model_sha256": "5f8147650d30cad3321d2f6727f8c8ec941441d9890c93fed47a09b0ae820af0",
+      "rows": [
+        {
+          "seconds": 1.1295287079410627,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.2104700839845464,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.0864161249483004,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.0454469589749351,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.1380313340341672,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.9734214169438928,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.2074153329012915,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.0249312500236556,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2190842089476064,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.1742802090011537,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.0597016660030931,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.3048230420099571,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.1090446669841185,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.0857660829788074,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.1837924169376493,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.0532595419790596,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.3759403750300407,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.0366166669409722,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2087265000445768,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.2029864999931306,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "reverse",
+      "configuration": "ct2",
+      "load_s": 2.6324094160227105,
+      "first_s": 1.482992250006646,
+      "peak_rss_bytes": 1356595200,
+      "same_as_first": 20,
+      "model_sha256": "5f8147650d30cad3321d2f6727f8c8ec941441d9890c93fed47a09b0ae820af0",
+      "rows": [
+        {
+          "seconds": 1.0705497079761699,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.2157653329195455,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.156890167039819,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.1086142080603167,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.1545630840118974,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.0938024159986526,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.4299212080659345,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.177522209007293,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.2452321670716628,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.283773332950659,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.0860516250832006,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.2657899589976296,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.1208043339429423,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.0589923330117017,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.0944631670136005,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.960878457990475,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.2724020420573652,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.0821449169889092,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.1798528749495745,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.225259124999866,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "reverse",
+      "configuration": "metal",
+      "load_s": 3.5268619999988005,
+      "first_s": 6.198735040961765,
+      "peak_rss_bytes": 540065792,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 1.593266874901019,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.1199435830349103,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.4339085419196635,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.5249557920033112,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.6020961250178516,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.9269148339517415,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.8905890000751242,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.8421676669968292,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.7245399999665096,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.664566208026372,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.751755499979481,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.919786834041588,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.4148247920675203,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.4727670000866055,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.7161822500638664,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.1259810000192374,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.9854174999054521,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.8645584170008078,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.9217545829014853,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 2.3432539999485016,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "reverse",
+      "configuration": "cpu4",
+      "load_s": 2.3548293330240995,
+      "first_s": 1.1999893749598414,
+      "peak_rss_bytes": 1689862144,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 0.9346336659509689,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.1092367499368265,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 0.91930362500716,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.9220163329737261,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.0005813329480588,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.8533893330022693,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.0407264579553157,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.8722709170542657,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.9987282090587541,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.0280879160854965,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.905716500012204,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.0345488749444485,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 0.9586982500040904,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 0.88700499990955,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 0.9543716670013964,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.8210726670222357,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.0419535419205204,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 0.8748098340583965,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.047196957981214,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.1460508750751615,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    },
+    {
+      "direction": "reverse",
+      "configuration": "cpu1",
+      "load_s": 2.367296625045128,
+      "first_s": 1.6769753750413656,
+      "peak_rss_bytes": 1692401664,
+      "same_as_first": 20,
+      "model_sha256": "d2b3bfaa16b92673672ed90eba7b326abe90062ac33b4b6132eb372686b7b69c",
+      "rows": [
+        {
+          "seconds": 1.328301583067514,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.483561540953815,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.426264000008814,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.300387499970384,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.4252869170159101,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.307409125030972,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.572531749960035,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.37426999991294,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.6291247500339523,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 2.0319718329701573,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.8073040830204263,
+          "words": 11,
+          "characters": 59,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 2.0806865830672905,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 1
+        },
+        {
+          "seconds": 1.774525957996957,
+          "words": 12,
+          "characters": 69,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 1.7933221251005307,
+          "words": 10,
+          "characters": 64,
+          "word_edits": 3,
+          "char_edits": 4
+        },
+        {
+          "seconds": 1.796359666972421,
+          "words": 8,
+          "characters": 67,
+          "word_edits": 1,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.6620846670120955,
+          "words": 7,
+          "characters": 48,
+          "word_edits": 2,
+          "char_edits": 2
+        },
+        {
+          "seconds": 2.1153581250691786,
+          "words": 14,
+          "characters": 91,
+          "word_edits": 3,
+          "char_edits": 3
+        },
+        {
+          "seconds": 1.7479937500320375,
+          "words": 9,
+          "characters": 50,
+          "word_edits": 0,
+          "char_edits": 0
+        },
+        {
+          "seconds": 2.004470416926779,
+          "words": 12,
+          "characters": 74,
+          "word_edits": 1,
+          "char_edits": 2
+        },
+        {
+          "seconds": 1.9687615829752758,
+          "words": 13,
+          "characters": 74,
+          "word_edits": 0,
+          "char_edits": 0
+        }
+      ]
+    }
+  ],
+  "samples": [
+    69334,
+    96000,
+    96000,
+    92000,
+    128000,
+    80000,
+    110000,
+    88000,
+    90667,
+    120000
+  ]
+}

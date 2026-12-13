@@ -1,0 +1,7 @@
+backend: torch
+device: cpu
+threads: 4
+language: sw
+model: ../work/models/torch
+manifest: ../work/clips.json
+repeats: 2

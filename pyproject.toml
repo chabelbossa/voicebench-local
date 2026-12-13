@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voicebench-local"
+version = "0.1.0"
+description = "Paired local speech recognition measurements with validated inputs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0.2,<7"]
+
+[project.optional-dependencies]
+asr = ["torch==2.8.0", "transformers==4.57.3", "numpy==2.2.6", "ctranslate2==4.8.1"]
+
+[project.scripts]
+voicebench = "voicebench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+voicebench = ["example.json"]
+
+[project.urls]
+Repository = "https://github.com/chabelbossa/voicebench-local"
+Issues = "https://github.com/chabelbossa/voicebench-local/issues"
